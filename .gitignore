@@ -1,0 +1,32 @@
+# Competition downloads and generated outputs
+/data/*
+!/data/README.md
+/outputs/
+*.csv
+!/results/forecasts.csv
+*.zip
+*.parquet
+*.pkl
+*.joblib
+
+# Local authentication and environment files
+.env
+.env.*
+kaggle.json
+.kaggle/
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# Python, notebooks and local editors
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
