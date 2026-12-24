@@ -1,0 +1,235 @@
+{
+  "source": "M5 forecasting accuracy.ipynb | saved Colab results",
+  "target": "Total units sold per store per day",
+  "pilot_CA_3": [
+    {
+      "model": "Linear Regression",
+      "mae_units": 257.48,
+      "rmse_units": 339.0,
+      "wape_pct": 4.07
+    },
+    {
+      "model": "Random Forest",
+      "mae_units": 320.34,
+      "rmse_units": 392.21,
+      "wape_pct": 5.07
+    },
+    {
+      "model": "Decision Tree",
+      "mae_units": 327.62,
+      "rmse_units": 435.58,
+      "wape_pct": 5.18
+    },
+    {
+      "model": "Seasonal Naive",
+      "mae_units": 411.57,
+      "rmse_units": 515.45,
+      "wape_pct": 6.51
+    },
+    {
+      "model": "Moving Average",
+      "mae_units": 922.14,
+      "rmse_units": 1059.5,
+      "wape_pct": 14.59
+    }
+  ],
+  "initial_validation": {
+    "start": "2016-03-28",
+    "end": "2016-04-24",
+    "models": [
+      {
+        "model": "xgboost",
+        "mae_units": 287.636,
+        "rmse_units": 384.933,
+        "wape_pct": 6.804
+      },
+      {
+        "model": "lightgbm",
+        "mae_units": 288.233,
+        "rmse_units": 386.552,
+        "wape_pct": 6.818
+      },
+      {
+        "model": "random_forest",
+        "mae_units": 299.47,
+        "rmse_units": 419.22,
+        "wape_pct": 7.084
+      },
+      {
+        "model": "linear_regression",
+        "mae_units": 310.815,
+        "rmse_units": 420.467,
+        "wape_pct": 7.353
+      },
+      {
+        "model": "decision_tree",
+        "mae_units": 357.851,
+        "rmse_units": 503.149,
+        "wape_pct": 8.465
+      },
+      {
+        "model": "seasonal_naive",
+        "mae_units": 454.221,
+        "rmse_units": 643.281,
+        "wape_pct": 10.745
+      },
+      {
+        "model": "moving_average",
+        "mae_units": 688.343,
+        "rmse_units": 881.402,
+        "wape_pct": 16.284
+      }
+    ]
+  },
+  "validation_folds": [
+    {
+      "fold": 1,
+      "start": "2016-01-04",
+      "end": "2016-01-31",
+      "model": "Random Forest",
+      "mae_units": 477.456,
+      "rmse_units": 637.575,
+      "wape_pct": 12.225
+    },
+    {
+      "fold": 1,
+      "start": "2016-01-04",
+      "end": "2016-01-31",
+      "model": "XGBoost",
+      "mae_units": 543.971,
+      "rmse_units": 708.54,
+      "wape_pct": 13.928
+    },
+    {
+      "fold": 1,
+      "start": "2016-01-04",
+      "end": "2016-01-31",
+      "model": "LightGBM",
+      "mae_units": 502.065,
+      "rmse_units": 656.682,
+      "wape_pct": 12.855
+    },
+    {
+      "fold": 2,
+      "start": "2016-02-01",
+      "end": "2016-02-28",
+      "model": "Random Forest",
+      "mae_units": 368.141,
+      "rmse_units": 507.928,
+      "wape_pct": 8.768
+    },
+    {
+      "fold": 2,
+      "start": "2016-02-01",
+      "end": "2016-02-28",
+      "model": "XGBoost",
+      "mae_units": 318.248,
+      "rmse_units": 446.174,
+      "wape_pct": 7.579
+    },
+    {
+      "fold": 2,
+      "start": "2016-02-01",
+      "end": "2016-02-28",
+      "model": "LightGBM",
+      "mae_units": 315.881,
+      "rmse_units": 444.119,
+      "wape_pct": 7.523
+    },
+    {
+      "fold": 3,
+      "start": "2016-02-29",
+      "end": "2016-03-27",
+      "model": "Random Forest",
+      "mae_units": 345.663,
+      "rmse_units": 519.16,
+      "wape_pct": 8.23
+    },
+    {
+      "fold": 3,
+      "start": "2016-02-29",
+      "end": "2016-03-27",
+      "model": "XGBoost",
+      "mae_units": 342.698,
+      "rmse_units": 520.581,
+      "wape_pct": 8.159
+    },
+    {
+      "fold": 3,
+      "start": "2016-02-29",
+      "end": "2016-03-27",
+      "model": "LightGBM",
+      "mae_units": 347.768,
+      "rmse_units": 526.85,
+      "wape_pct": 8.28
+    },
+    {
+      "fold": 4,
+      "start": "2016-03-28",
+      "end": "2016-04-24",
+      "model": "Random Forest",
+      "mae_units": 299.47,
+      "rmse_units": 419.22,
+      "wape_pct": 7.084
+    },
+    {
+      "fold": 4,
+      "start": "2016-03-28",
+      "end": "2016-04-24",
+      "model": "XGBoost",
+      "mae_units": 287.636,
+      "rmse_units": 384.933,
+      "wape_pct": 6.804
+    },
+    {
+      "fold": 4,
+      "start": "2016-03-28",
+      "end": "2016-04-24",
+      "model": "LightGBM",
+      "mae_units": 288.233,
+      "rmse_units": 386.552,
+      "wape_pct": 6.818
+    }
+  ],
+  "mean_validation": [
+    {
+      "model": "LightGBM",
+      "mae_units": 363.487,
+      "rmse_units": 503.551,
+      "wape_pct": 8.869
+    },
+    {
+      "model": "Random Forest",
+      "mae_units": 372.683,
+      "rmse_units": 520.971,
+      "wape_pct": 9.077
+    },
+    {
+      "model": "XGBoost",
+      "mae_units": 373.138,
+      "rmse_units": 515.057,
+      "wape_pct": 9.118
+    }
+  ],
+  "tuning": {
+    "model": "LightGBM",
+    "parameters": {
+      "num_leaves": 15,
+      "n_estimators": 200,
+      "max_depth": 5,
+      "learning_rate": 0.03
+    },
+    "mean_wape_pct": 8.478720694729915
+  },
+  "final_test": {
+    "model": "Tuned LightGBM",
+    "start": "2016-04-25",
+    "end": "2016-05-22",
+    "stores": 10,
+    "horizon_days": 28,
+    "predictions": 280,
+    "mae_units": 316.8802116496992,
+    "rmse_units": 432.50571385075716,
+    "wape_pct": 7.203202826346263
+  }
+}
